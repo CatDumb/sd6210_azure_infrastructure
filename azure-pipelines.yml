@@ -22,7 +22,7 @@ variables:
   namespace: msa-azure
 
 pool:
-  vmImage: ubuntu-latest
+  name: Default
 
 stages:
   - stage: Build
